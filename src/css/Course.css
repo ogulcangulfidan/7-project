@@ -1,0 +1,40 @@
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.course{
+    width: 300px;
+    height: auto;
+    background-color: #fff;
+    border-radius: 5px;
+    font-size: 18px;
+    box-shadow: 5px 5px 15px 5px grey;
+    
+}
+
+.course-content{
+    padding: 10px;
+}
+
+.course>img{
+    width: 100%;
+   
+}
+
+.course-content>p{
+    line-height: 1.5;
+}
+.course-content > a{
+    text-decoration: none;
+}
+
+.course-content>div{
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: rgb(224, 73, 73);
+    font-weight: bold;
+}
